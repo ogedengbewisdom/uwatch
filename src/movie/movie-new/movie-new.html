@@ -1,1 +1,139 @@
-<p>movie-new works!</p>
+
+<form [formGroup]="movieForm" class="form-wrapper">
+
+    <div class="form">
+
+    <app-text-input [formGroup]="movieForm" name="title" placeholder="Title" label="Title" [hasError]="hasError('title')" [errorMessage]="errorMessage('title')" />
+  
+    <app-text-area [formGroup]="movieForm" name="description" placeholder="Description" label="Description" [hasError]="hasError('description')" [errorMessage]="errorMessage('description')" />
+  
+    <app-text-input [formGroup]="movieForm" name="rating" placeholder="Rating" label="Rating" type="number" [hasError]="hasError('rating')" [errorMessage]="errorMessage('rating')" />
+  
+    <app-text-input [formGroup]="movieForm" name="videoUrl" placeholder="Video URL" label="Video URL" type="url" [hasError]="hasError('videoUrl')" [errorMessage]="errorMessage('videoUrl')" />
+  
+    <app-text-input [formGroup]="movieForm" name="thumbnail" placeholder="Thumbnail URL" label="Thumbnail URL" type="url" [hasError]="hasError('thumbnail')" [errorMessage]="errorMessage('thumbnail')" />
+    <app-text-input [formGroup]="movieForm" name="releaseDate" placeholder="Release Date" label="Release Date" type="date" [hasError]="hasError('releaseDate')" [errorMessage]="errorMessage('releaseDate')" />
+    <div class="form-array-container">
+        <app-button variant="tertiary" size="large" [fullWidth]="true" type="button" (click)="addGenre()">Add Genre</app-button>
+
+    
+        <div formArrayName="genres" class="form-array-wrapper">
+
+            @for (genre of genresArray.controls; track $index) {
+            
+                <div class="form-array-item">
+            
+                    <div class="input-wrapper">
+            
+                        <label [for]="'genres' + $index">Genre</label>
+            
+                        <input type="text" [id]="'genres' + $index" [formControlName]="$index" placeholder="Genre" [class.error]="hasArrayError($index, genresArray)"/>
+            
+                        @if (hasArrayError($index, genresArray)) {
+            
+                            <p>{{getArrayErrorMessage($index, genresArray)}}</p>
+            
+                        }
+            
+                    </div>
+            
+                    <app-button variant="secondary" size="small" type="button" (click)="removeGenre($index)">Remove</app-button>
+            
+                </div>
+            
+            }
+        
+        </div>
+
+        <app-button variant="tertiary" size="large" [fullWidth]="true" type="button" (click)="addCast()">Add Cast</app-button>
+
+        <div formArrayName="cast" class="form-array-wrapper">
+
+            @for (cast of castArray.controls; track $index) {
+            
+                <div class="form-array-item">
+            
+                    <div class="input-wrapper">
+            
+                        <label [for]="'cast' + $index">Cast</label>
+            
+                        <input type="text" [id]="'cast' + $index" [formControlName]="$index" placeholder="Cast Name" [class.error]="hasArrayError($index, castArray)"/>
+            
+                        @if (hasArrayError($index, castArray)) {
+            
+                            <p>{{getArrayErrorMessage($index, castArray)}}</p>
+            
+                        }
+            
+                    </div>
+            
+                    <app-button variant="secondary" size="small" type="button" (click)="removeCast($index)">Remove</app-button>
+            
+                </div>
+            
+            }
+        
+        </div>
+
+        <app-button variant="tertiary" size="large" [fullWidth]="true" type="button" (click)="addCrew()">Add Crew</app-button>
+
+        <div formArrayName="crew" class="form-array-wrapper">
+
+            @for (crew of crewArray.controls; track $index) {
+
+                <div class="form-array-item" [formGroupName]="$index">
+
+                    <div class="input-wrapper">
+            
+                        <label [for]="'crew-name' + $index">Name</label>
+            
+                        <input type="text" [id]="'crew-name' + $index" formControlName="name" placeholder="Name" [class.error]="hasArrayError($index, crewArray, 'name')"/>
+            
+                        @if (hasArrayError($index, crewArray, 'name')) {
+            
+                            <p>{{getArrayErrorMessage($index, crewArray, 'name')}}</p>
+            
+                        }
+            
+                    </div>
+
+                    <div class="input-wrapper">
+            
+                        <label [for]="'crew-role' + $index">Role</label>
+            
+                        <input type="text" [id]="'crew-role' + $index" formControlName="role" placeholder="Role" [class.error]="hasArrayError($index, crewArray, 'role')"/>
+            
+                        @if (hasArrayError($index, crewArray, 'role')) {
+            
+                            <p>{{getArrayErrorMessage($index, crewArray, 'role')}}</p>
+            
+                        }
+            
+                    </div>
+
+                    <app-button variant="secondary" size="small" type="button" (click)="removeCrew($index)">Remove</app-button>
+                </div>
+
+            }
+
+        </div>
+    </div>
+
+   <div class="status-container">
+    @if(state$ | async ; as state) {
+        @if(state.isLoading) {
+            <p class="alert-loading">Loading...</p>
+        }
+        @if(state.success) {
+            <p class="alert-success">{{state.success}} {{state.statusCode}}</p>
+        }
+        @if(state.error) {
+            <p class="alert-error">{{state.error}} {{state.statusCode}}</p>
+        }
+        <app-button variant="primary" size="large" [fullWidth]="true" type="button" (click)="saveMovie()" [disabled]="movieForm.invalid || state.isLoading">{{isEditMode ? 'Update' : 'Create'}} Movie</app-button>
+    }
+
+   </div>
+
+</div>
+</form>

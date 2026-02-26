@@ -1,1 +1,22 @@
-<p>home works!</p>
+<div class="home-wrapper">
+    <main class="main-wrapper">
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Watch Unlimited movies, sports and more for free</h1>
+                <p>Uwatch is a free streaming platform that allows you to watch unlimited movies, sports and more for free.</p>
+           <app-button size="large" variant="secondary" (buttonClick)="browseMovies()">Browse Movies</app-button>
+            </div>
+        </section>
+
+        <section class="card-section">
+            @for (reason of REASONS_TO_WATCH; track reason.id) {
+                <article class="card-wrapper">
+                    <h4>{{reason.title}}</h4>
+                    <p>{{reason.description}}</p>
+                </article>
+            }
+
+        </section>
+    </main>
+    <app-footer />
+</div>

@@ -1,0 +1,17 @@
+.footer-wrapper {
+    padding: 2rem 0.5rem;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: transparent;
+    color: #fff;
+
+}
+
+@media (max-width: 768px) {
+    .footer-wrapper {
+        font-size: 12px;
+        /* padding: 2rem 0.5rem; */
+    }
+}

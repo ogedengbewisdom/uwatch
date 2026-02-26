@@ -1,0 +1,61 @@
+
+.button-wrapper {
+    background-color: rgb(229, 9, 20);
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.button-wrapper.small {
+    font-size: 12px;
+    padding: 0.25rem;
+}
+.button-wrapper.medium {
+    font-size: 14px;
+    padding: 0.5rem;
+}
+.button-wrapper.large {
+    font-size: 16px;
+    padding: 0.75rem;
+}
+
+.button-wrapper.primary {
+    background-color: rgb(229, 9, 20);
+}
+
+.button-wrapper.secondary {
+    background-color: #fff;
+    color: rgb(229, 9, 20);
+}
+
+.button-wrapper.tertiary {
+    background-color: transparent;
+    color: #333;
+    border: 1px solid #333;
+}
+
+.button-wrapper.fullWidth {
+    width: 100%;
+}
+
+.button-wrapper:hover {
+    /* background-color: rgb(199, 8, 17); */
+    opacity: 0.5;
+    /* color: #000; */
+}
+
+.button-wrapper:disabled, .button-wrapper.loading {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+:host {
+    display: block;
+}

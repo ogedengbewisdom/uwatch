@@ -1,8 +1,11 @@
-import { Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { Footer } from '../shared/components/footer/footer';
 
 @Component({
   selector: 'app-not-found',
-  imports: [],
+  imports: [CommonModule, Footer],
+  changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './not-found.html',
   styleUrl: './not-found.css',
 })

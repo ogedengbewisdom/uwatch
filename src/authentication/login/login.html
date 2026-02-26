@@ -1,1 +1,17 @@
-<p>login works!</p>
+<div class="login-container">
+    <main class="main-wrapper">
+        <h1>Enter your info to sign in</h1>
+        <form [formGroup]="loginForm" class="form">
+            @if (loginForm.statusChanges | async) {}
+
+                <app-text-input placeholder="Enter email" name="email" type="email" label="Email"
+                  [formGroup]="loginForm"
+                  [hasError]="hasError('email')"
+                  [errorMessage]="errorMessage('email')" />
+
+                <app-password-input [formGroup]="loginForm" name="password" placeholder="Password" label="Password" [hasError]="hasError('password')" [errorMessage]="errorMessage('password')" type="password" />
+            <app-button variant="primary" size="large" [fullWidth]="true" type="submit" (buttonClick)="signIn()">Sign in</app-button>
+        </form>
+    </main>
+    <app-footer />
+</div>

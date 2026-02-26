@@ -1,2 +1,9 @@
 
+<!-- <ng-container *ngIf="!(isMoviePage$ | async)">
+  <app-navbar />
+</ng-container> -->
+@if (!(isMoviePage$ | async)) {
+  <app-navbar />
+}
 <router-outlet />
+

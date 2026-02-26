@@ -1,1 +1,27 @@
-<p>navbar works!</p>
+<header class="header-wrapper">
+    <div class="navbar-wrapper">
+        <div class="logo-wrapper">
+            <img src="/uwatchLogo.png" alt="Uwatch logo" class="logo-image">
+            <h2>UWatch</h2>
+        
+        </div>
+
+        <div class="navbar-content">
+            <nav>
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a></li>
+                    @if (isLoggedIn) {
+                        <li class="nav-item"><a class="nav-link" routerLink="/movie">Movies</a></li>
+                    }
+                    @if (!isLoggedIn) {
+                        <li class="nav-item"><a class="nav-link" routerLink="/login">Login</a></li>
+                    }
+                </ul>
+            </nav>
+
+            @if (isLoggedIn) {
+                <p>{{currentUser}}</p>
+            }
+        </div>
+    </div>
+</header>

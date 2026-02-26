@@ -1,0 +1,9 @@
+<article class="movie-item" (click)="navigateToMovieDetail(movie.id)">
+    <div class="movie-item-image">
+        <img [src]="movie.thumbnail" [alt]="movie.title">
+    </div>
+    <div class="movie-item-content">
+        <h3 class="movie-item-title">{{movie.title | truncate}}</h3>
+        <p class="movie-item-description">{{movie.description | truncate: 50}}</p>
+    </div>
+</article>

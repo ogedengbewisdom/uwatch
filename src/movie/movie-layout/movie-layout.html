@@ -1,3 +1,92 @@
-<p>movie-layout works!</p>
 
-<router-outlet />
+<div class="layout">
+    <aside class="sidebar">
+      <div class="logo-wrapper" (click)="navigateTo('/')">
+        <img src="/uwatchLogo.png" alt="uwatch logo" class="logo">
+        <h5>UWatch</h5>
+      </div>
+        <nav class="nav">
+          <ul class="nav-list">
+            @for (navLink of navLinks; track navLink.label) {
+              <li class="nav-item">
+                <a 
+                  class="nav-link" 
+                  [routerLink]="navLink.routerLink" 
+                  routerLinkActive="active" 
+                  [routerLinkActiveOptions]="{ exact: navLink.exact }">
+                  {{navLink.label | titlecase}}
+                </a>
+              </li>
+            }
+          </ul>
+        </nav>
+       <app-button (buttonClick)="logout()" [fullWidth]="true" variant="secondary">Logout</app-button>
+    </aside>
+  
+    <div class="main">
+      <header class="header">
+        <div>
+          <div class="menu-icon" role="button" (click)="toggleMenu()">
+              <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+          </div>
+          @if(isMenuOpen$ | async) {
+            <div class="menu-overlay" (click)="toggleMenu()"></div>
+              <div class="menu-content">
+                <div class="menu-header">
+                  <div class="menu-header-logo">
+                    <img src="/uwatchLogo.png" alt="uwatch logo" class="logo">
+                    <h5>UWatch</h5>
+                  </div>
+                  <div class="menu-header-close" (click)="toggleMenu()" role="button">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="menu-wrapper">
+                <ul class="menu-list">
+                  @for (navLink of navLinks; track navLink.label) {
+                    <li class="menu-item">
+                      <a class="menu-link" [routerLink]="navLink.routerLink" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: navLink.exact }" (click)="toggleMenu()">{{navLink.label | titlecase}}</a>
+                    </li>
+                  }
+                </ul>
+  
+                <div class="menu-logout">
+                  <app-button (buttonClick)="logout()" [fullWidth]="true" variant="secondary">Logout</app-button>
+                </div>
+              </div>
+            </div>
+          }
+        </div>
+        <div class="email-wrapper">
+              <p *ngIf="currentUser$ | async as email" class="email">{{email | truncate: 31}}</p>
+            <div class="avatar">{{currentUser$ | async | slice:0:2 | uppercase}}</div>
+        </div>
+        
+      </header>
+  
+      <!-- <main class="content">
+        <router-outlet></router-outlet>
+      </main> -->
+      <main class="content">
+        <div class="content-inner">
+          <router-outlet></router-outlet>
+        </div>
+      </main>
+    </div>
+  </div>
+  

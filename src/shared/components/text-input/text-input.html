@@ -1,1 +1,8 @@
-<p>text-input works!</p>
+<div class="input-wrapper" [formGroup]="formGroup">
+    <label [for]="name">{{label}}</label>
+    <input [type]="type" [id]="name" [placeholder]="placeholder" class="text-input" [class.error]="hasError"
+        [formControlName]="name">
+    @if (hasError) {
+    <p>{{errorMessage}}</p>
+    }
+</div>

@@ -1,1 +1,84 @@
-<p>movie-detail works!</p>
+@if(state$ | async; as state) {
+    @if(state.isLoading) {
+        <app-loader />
+    }
+    @if(state.error) {
+        <app-show-error [error]="state.error" [statusCode]="state.statusCode" />
+    }
+
+    @if(state.success) {
+
+        <div class="movie-detail" *ngIf="movie$ | async as movie">
+            <div class="player-wrapper">
+                <video class="player" controls>
+                  <source [src]="movie.videoUrl" type="video/mp4" />
+                </video>
+              </div>
+            <div class="movie-detail-content">
+                <h3 class="movie-detail-title">{{movie.title}}</h3>
+                <div class="movie-detail-info">
+                    <p class="movie-detail-info-item">
+                        <span class="movie-detail-info-item-label">Ratings:</span>
+                        <span class="movie-detail-info-item-value">{{movie.rating}}</span>
+                    </p>
+                  @if(movie.releaseDate) {  
+                    <p class="movie-detail-info-item">
+                          <span class="movie-detail-info-item-label">Release Date:</span>
+                          <span class="movie-detail-info-item-value">{{movie.releaseDate | date:'dd/MM/yyyy'}}</span>
+                      </p>
+                  }
+                    <p class="movie-detail-info-item">
+                        <span class="movie-detail-info-item-label">Genres:</span>
+                        <span class="movie-detail-info-item-value">{{movie.genres.join(', ')}}</span>
+                    </p>
+                    <p class="movie-detail-info-item">
+                        <span class="movie-detail-info-item-label">Cast:</span>
+                        <span class="movie-detail-info-item-value">{{movie.cast.join(', ')}}</span>
+                    </p>
+                    <p class="movie-detail-info-item">
+                        <span class="movie-detail-info-item-label">Crew:</span>
+                        @for (crew of movie.crew; track crew.role) {
+                            <p class="movie-detail-info-item-value">{{crew.name}} - {{crew.role}}</p>
+                        }
+                    </p>
+                <p class="movie-detail-description">{{movie.description}}</p>
+
+
+                <div class="local-status">
+                    @if(localState$ | async ;as localState) {
+                        <!-- @if(localState) { -->
+                        @if(localState.success) {
+                            <div class="status-container">
+                                <p class="local-status-success">{{localState.success}}</p>
+                                <span class="status-code">{{localState.statusCode}}</span>
+                            </div>
+                 
+                        }
+                        @if(localState.error) {
+                            <div class="status-container">
+                                <p class="local-status-error">{{localState.error}}</p>
+                                <span class="status-code">{{localState.statusCode}}</span>
+                            </div>
+                        }
+                    }
+                </div>
+        
+                <div class="movie-detail-actions">
+                    <app-button [fullWidth]="true" variant="secondary" [disabled]="state.isLoading" (buttonClick)="navigateToMovieEdit(movie.id)">Edit</app-button>
+                    
+                    @if(isInFavorites(movie.id)) {
+                        <app-button [fullWidth]="true" variant="secondary" [disabled]="state.isLoading" (buttonClick)="removeFromFavorites(movie.id)">Remove from Favorites</app-button>
+                    } @else {
+                        <app-button [fullWidth]="true" variant="secondary" [disabled]="state.isLoading" (buttonClick)="addToFavorites(movie.id)">Add to Favorites</app-button>
+                    }
+                    
+                    <!-- <app-button [fullWidth]="true" variant="secondary" [disabled]="state.isLoading" (buttonClick)="addToFavorites(movie.id)">Add to Favorite</app-button> -->
+                    <app-button [fullWidth]="true" variant="secondary" [disabled]="state.isLoading" (buttonClick)="deleteMovie(movie.id)">Delete</app-button>
+                </div>
+            </div>
+        </div>
+        </div>
+
+    }
+}
+

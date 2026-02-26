@@ -1,0 +1,522 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Big Buck Benny",
+      "description": "A large, lovable rabbit embarks on an adventure in a sunny meadow, only to find himself tormented by three mischievous rodents. What begins as a peaceful day turns into a comedic tale of revenge and redemption in the heart of nature.",
+      "rating": 7.8,
+      "releaseDate": "2026-02-27",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Frank the Bunny",
+        "Ringtail",
+        "Frank"
+      ],
+      "crew": [
+        {
+          "name": "Sacha Goedegebure",
+          "role": "Director"
+        },
+        {
+          "name": "Ton Roosendaal",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/800px-Big_buck_bunny_poster_big.jpg",
+      "updatedAt": "2026-02-26T10:42:29.330Z"
+    },
+    {
+      "id": "2",
+      "title": "Big Elephant Dream",
+      "description": "Two strange characters explore a fantastic mechanical world built inside the mind of a genius inventor. Their journey blurs the line between reality and imagination in this groundbreaking open-source animated film.",
+      "rating": 6.9,
+      "releaseDate": "2026-02-27",
+      "genres": [
+        "Animation",
+        "Sci-Fi",
+        "Drama"
+      ],
+      "cast": [
+        "Emo",
+        "Proog"
+      ],
+      "crew": [
+        {
+          "name": "Wisdom Ross",
+          "role": "Director"
+        },
+        {
+          "name": "Ton Roosendaal",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Elephants_Dream_s5_both.jpg/800px-Elephants_Dream_s5_both.jpg",
+      "updatedAt": "2026-02-26T10:45:23.564Z"
+    },
+    {
+      "id": "5",
+      "title": "For Bigger Blazes",
+      "description": "An adrenaline-fueled showcase of raw power and speed, featuring some of the most breathtaking automotive stunts ever captured on film. Buckle up for an explosive ride that pushes every boundary.",
+      "rating": 6.5,
+      "genres": [
+        "Action",
+        "Documentary",
+        "Thriller"
+      ],
+      "cast": [
+        "Various Stunt Drivers"
+      ],
+      "crew": [
+        {
+          "name": "Google Creative Lab",
+          "role": "Director"
+        },
+        {
+          "name": "Google Inc.",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "thumbnail": "https://picsum.photos/seed/blazes/800/1200"
+    },
+    {
+      "id": "6",
+      "title": "For Bigger Escapes",
+      "description": "A pulse-pounding thriller about a man on the run across three continents, using nothing but his wits and the open road to stay one step ahead of the relentless agents hunting him down.",
+      "rating": 7,
+      "genres": [
+        "Thriller",
+        "Action",
+        "Mystery"
+      ],
+      "cast": [
+        "Marcus Hale",
+        "Agent Rivera"
+      ],
+      "crew": [
+        {
+          "name": "Google Creative Lab",
+          "role": "Director"
+        },
+        {
+          "name": "Google Inc.",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "thumbnail": "https://picsum.photos/seed/escapes/800/1200"
+    },
+    {
+      "id": "7",
+      "title": "For Bigger Fun",
+      "description": "A colourful, energetic celebration of life, friendship, and the unexpected moments that make every day worth living. This feel-good adventure reminds us that the best experiences are shared ones.",
+      "rating": 7.5,
+      "genres": [
+        "Comedy",
+        "Family",
+        "Adventure"
+      ],
+      "cast": [
+        "Jamie Cole",
+        "Priya Nair",
+        "Dex Romero"
+      ],
+      "crew": [
+        {
+          "name": "Google Creative Lab",
+          "role": "Director"
+        },
+        {
+          "name": "Google Inc.",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+      "thumbnail": "https://picsum.photos/seed/fun/800/1200"
+    },
+    {
+      "id": "8",
+      "title": "For Bigger Joyrides",
+      "description": "Two best friends steal a luxury sports car and embark on an unforgettable cross-country road trip, discovering freedom, love, and themselves along the way before the inevitable reckoning arrives.",
+      "rating": 7.2,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Leo Briggs",
+        "Sam Okafor"
+      ],
+      "crew": [
+        {
+          "name": "Google Creative Lab",
+          "role": "Director"
+        },
+        {
+          "name": "Google Inc.",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+      "thumbnail": "https://picsum.photos/seed/joyrides/800/1200"
+    },
+    {
+      "id": "9",
+      "title": "For Bigger Meltdowns",
+      "description": "A gripping psychological drama about a seasoned detective on the edge of a breakdown, racing to solve a case that hits dangerously close to home before his fractured mind gives way entirely.",
+      "rating": 8,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Mystery"
+      ],
+      "cast": [
+        "Det. Rowe",
+        "Dr. Yemi Adisa"
+      ],
+      "crew": [
+        {
+          "name": "Google Creative Lab",
+          "role": "Director"
+        },
+        {
+          "name": "Google Inc.",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+      "thumbnail": "https://picsum.photos/seed/meltdowns/800/1200"
+    },
+    {
+      "id": "10",
+      "title": "Oceans",
+      "description": "A sweeping, visually stunning journey beneath the surface of the world's oceans, revealing the extraordinary creatures and fragile ecosystems that exist in the deep blue unknown.",
+      "rating": 8.4,
+      "genres": [
+        "Documentary",
+        "Nature",
+        "Family"
+      ],
+      "cast": [
+        "Narrated by Pierce Brosnan"
+      ],
+      "crew": [
+        {
+          "name": "Jacques Cluzaud",
+          "role": "Director"
+        },
+        {
+          "name": "Jacques Perrin",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://vjs.zencdn.net/v/oceans.mp4",
+      "thumbnail": "https://picsum.photos/seed/oceans/800/1200"
+    },
+    {
+      "id": "11",
+      "title": "Subarau Outback",
+      "description": "Follow professional off-road drivers as they push the Subaru Outback to its absolute limits across rugged terrain, muddy trails, and steep mountain passes in this thrilling automotive documentary.",
+      "rating": 6.7,
+      "genres": [
+        "Documentary",
+        "Action",
+        "Sport"
+      ],
+      "cast": [
+        "Pro Driver Team Subaru"
+      ],
+      "crew": [
+        {
+          "name": "Subaru Films",
+          "role": "Director"
+        },
+        {
+          "name": "Subaru Corp.",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+      "thumbnail": "https://picsum.photos/seed/subaru/800/1200"
+    },
+    {
+      "id": "12",
+      "title": "Volkswagen GTI Review",
+      "description": "An in-depth look at the iconic Volkswagen GTI, exploring its rich racing heritage, precision German engineering, and what makes it one of the most beloved hot hatches in automotive history.",
+      "rating": 7.1,
+      "genres": [
+        "Documentary",
+        "Sport"
+      ],
+      "cast": [
+        "Auto Review Team"
+      ],
+      "crew": [
+        {
+          "name": "VW Media",
+          "role": "Director"
+        },
+        {
+          "name": "Volkswagen AG",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4",
+      "thumbnail": "https://picsum.photos/seed/vwgti/800/1200"
+    },
+    {
+      "id": "13",
+      "title": "We Are Going On Bullrun",
+      "description": "A documentary following a group of daring drivers as they compete in the legendary Bullrun rally, racing across thousands of miles of open highway in exotic supercars with nothing but bravado and horsepower.",
+      "rating": 7.4,
+      "genres": [
+        "Documentary",
+        "Action",
+        "Sport"
+      ],
+      "cast": [
+        "Bullrun Rally Teams"
+      ],
+      "crew": [
+        {
+          "name": "Rally Films",
+          "role": "Director"
+        },
+        {
+          "name": "Bullrun Media",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+      "thumbnail": "https://picsum.photos/seed/bullrun/800/1200"
+    },
+    {
+      "id": "14",
+      "title": "What Car Can You Get For A Grand",
+      "description": "Three motoring journalists each spend exactly one thousand pounds on a used car, then compete in a series of hilarious challenges to prove who got the best deal in the most entertaining automotive show on wheels.",
+      "rating": 7.6,
+      "genres": [
+        "Comedy",
+        "Documentary",
+        "Sport"
+      ],
+      "cast": [
+        "Jeremy Hammond",
+        "Tina Clarkson",
+        "Russ May"
+      ],
+      "crew": [
+        {
+          "name": "Top Gear Studios",
+          "role": "Director"
+        },
+        {
+          "name": "BBC Productions",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4",
+      "thumbnail": "https://picsum.photos/seed/cargrand/800/1200"
+    },
+    {
+      "id": "15",
+      "title": "The Bunny Conspiracy",
+      "description": "When a mild-mannered librarian stumbles upon a secret society of genetically enhanced rabbits plotting world domination, he must decide whether to expose them or join their surprisingly well-organised cause.",
+      "rating": 6.8,
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Harold Webb",
+        "Agent Cottontail"
+      ],
+      "crew": [
+        {
+          "name": "Studio Blender",
+          "role": "Director"
+        },
+        {
+          "name": "Open Media Foundation",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+      "thumbnail": "https://picsum.photos/seed/bunnycon/800/1200"
+    },
+    {
+      "id": "16",
+      "title": "Sintel: The Lost Chapter",
+      "description": "An untold chapter in Sintel's legendary quest, uncovering the years she spent training under a blind swordmaster in the frozen north before embarking on the dragon hunt that would define her destiny.",
+      "rating": 8.3,
+      "genres": [
+        "Fantasy",
+        "Animation",
+        "Adventure"
+      ],
+      "cast": [
+        "Sintel",
+        "Master Boru"
+      ],
+      "crew": [
+        {
+          "name": "Blender Foundation",
+          "role": "Director"
+        },
+        {
+          "name": "Ton Roosendaal",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+      "thumbnail": "https://picsum.photos/seed/sintel2/800/1200"
+    },
+    {
+      "id": "17",
+      "title": "Meadow Dreams",
+      "description": "A slow-burn coming-of-age story set in the English countryside, where a teenage girl discovers an old camera and begins documenting the hidden lives of her eccentric neighbours one summer.",
+      "rating": 7.9,
+      "genres": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "cast": [
+        "Ellie Hart",
+        "Mr. Finch",
+        "Rosie Bloom"
+      ],
+      "crew": [
+        {
+          "name": "Clara Webb",
+          "role": "Director"
+        },
+        {
+          "name": "Indie Vista Films",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://media.w3.org/2010/05/bunny/movie.mp4",
+      "thumbnail": "https://picsum.photos/seed/meadow/800/1200"
+    },
+    {
+      "id": "18",
+      "title": "Velocity",
+      "description": "A young engineer builds the world's fastest motorcycle from spare parts in her garage and enters an underground race that puts her up against seasoned professionals, criminal syndicates, and her own self-doubt.",
+      "rating": 7.7,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sport"
+      ],
+      "cast": [
+        "Zara Ike",
+        "Dono Cruz",
+        "Agent Mills"
+      ],
+      "crew": [
+        {
+          "name": "Nia Osei",
+          "role": "Director"
+        },
+        {
+          "name": "Streetfire Productions",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://media.w3.org/2010/05/video/movie_300.mp4",
+      "thumbnail": "https://picsum.photos/seed/velocity/800/1200"
+    },
+    {
+      "id": "19",
+      "title": "W3 Chronicles",
+      "description": "A gripping sci-fi epic set in 2157, where the last surviving AI attempts to rewrite the history of humanity by hacking into the global memory network and erasing every record of the war that nearly ended civilisation.",
+      "rating": 8.2,
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Drama"
+      ],
+      "cast": [
+        "ARIA-7",
+        "Commander Solis",
+        "Dr. Fenn"
+      ],
+      "crew": [
+        {
+          "name": "Axel Morin",
+          "role": "Director"
+        },
+        {
+          "name": "Neon Drift Studios",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://www.w3schools.com/html/movie.mp4",
+      "thumbnail": "https://picsum.photos/seed/w3chron/800/1200"
+    },
+    {
+      "id": "20",
+      "title": "The Last Meadow",
+      "description": "On the eve of environmental collapse, a retired botanist makes one final journey to the world's last surviving wildflower meadow to scatter the seeds that could bring nature back from the brink of extinction.",
+      "rating": 8.6,
+      "genres": [
+        "Drama",
+        "Documentary",
+        "Nature"
+      ],
+      "cast": [
+        "Prof. Ada Morrow",
+        "Luca Bianchi"
+      ],
+      "crew": [
+        {
+          "name": "Freya Nolan",
+          "role": "Director"
+        },
+        {
+          "name": "GreenFrame Films",
+          "role": "Producer"
+        }
+      ],
+      "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "thumbnail": "https://picsum.photos/seed/lastmeadow/800/1200"
+    },
+    {
+      "id": "9f99",
+      "title": "Sintel",
+      "description": "A young woman named Sintel searches endlessly for a baby dragon she once rescued and befriended. Her dangerous quest across frozen wastelands and dark dungeons uncovers a heartbreaking truth about the passage of time.",
+      "rating": "5",
+      "genres": [
+        "Animation"
+      ],
+      "cast": [
+        "Sintel"
+      ],
+      "crew": [
+        {
+          "name": "Wisdom Ogedengbe",
+          "role": "Backend-dev"
+        }
+      ],
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Sintel_Movie_Poster.jpg/800px-Sintel_Movie_Poster.jpg"
+    }
+  ],
+  "favorites": [
+    {
+      "id": "904a",
+      "movieId": "2",
+      "createdAt": "2026-02-26T13:25:36.896Z",
+      "updatedAt": "2026-02-26T13:25:36.896Z"
+    }
+  ]
+}

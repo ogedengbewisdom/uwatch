@@ -1,0 +1,108 @@
+.home-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url('/backgroundImage.jpg');
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+
+.main-wrapper {
+    max-width: 1280px;
+    margin: 0 auto;
+    width: 100%;
+    min-height: calc(100vh - 90px);
+    /* height: 100%; */
+    /* padding-top: 100px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 200px;
+    flex: 1;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    gap: 16px;
+    padding-inline: 1rem;
+}
+
+.card-section {
+    margin-top: 3rem;
+    padding: 1rem;
+    display: grid;
+    /* grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); */
+    grid-template-columns: repeat(3, 1fr);
+    /* flex-wrap: wrap; */
+    gap: 16px;
+    /* justify-content: center;
+    align-items: center; */
+    /* padding-top: 100px; */
+}
+
+.card-wrapper {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* text-align: center; */
+
+    font-family: 'Roboto', sans-serif;
+    gap: 16px;
+    /* width: 100%; */
+    /* max-width: 400px; */
+    border-radius: 10px;
+    padding: 1rem;
+    background-color: rgb(32, 19, 34);
+}
+.card-wrapper h4 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #fff;
+}
+.card-wrapper p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #fff;
+}
+
+
+@media (max-width: 768px) {
+
+    .main-wrapper {
+        padding-top: 150px;
+    }
+    .hero-content {
+        padding-inline: 0.7rem;
+    }
+
+    .hero-content h1 {
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .hero-content p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .card-section {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .card-wrapper {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+

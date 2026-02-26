@@ -1,0 +1,3 @@
+<button (click)="buttonClick.emit()" class="button-wrapper" [class.small]="size === 'small'" [class.medium]="size === 'medium'" [class.large]="size === 'large'" [class.primary]="variant === 'primary'" [class.secondary]="variant === 'secondary'" [class.tertiary]="variant === 'tertiary'" [class.fullWidth]="fullWidth" [disabled]="disabled" [class.loading]="loading"  [type]="type">
+    <ng-content></ng-content>
+</button>

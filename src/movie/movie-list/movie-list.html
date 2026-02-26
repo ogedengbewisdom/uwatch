@@ -1,1 +1,22 @@
-<p>movie-list works!</p>
+
+@if(state$ | async; as state) {
+    @if(state.isLoading) {
+        <app-loader />
+    }
+    @if(state.error) {
+        <app-show-error [error]="state.error" [statusCode]="state.statusCode" />
+    }
+    @if(state.success) {
+        <div class="movie-list">
+            @for (movie of movies$ | async; track movie.id) {
+                <app-movie-item [movie]="movie" />
+            }@empty {
+                <div class="movie-list-empty">
+                    <div class="inner-content">
+                        <p>No movies found</p>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+}
